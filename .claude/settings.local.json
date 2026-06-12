@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import pandas as pd; df = pd.read_csv\\('results/mmm_benchmark_results.csv'\\); print\\(df.groupby\\(['scenario','model']\\).size\\(\\).reset_index\\(name='rows'\\).to_string\\(\\)\\)\")",
+      "Bash(python -c \"import pymc; print\\('PyMC version:', pymc.__version__\\)\")",
+      "Bash(python -c \"import pytensor; print\\('pytensor version:', pytensor.__version__\\)\")",
+      "Bash(python -c \"import nevergrad; print\\('nevergrad version:', nevergrad.__version__\\)\")",
+      "Bash(python -c \"import pymc_marketing; print\\('pymc-marketing:', pymc_marketing.__version__\\)\")",
+      "Bash(python -c \"import meridian; print\\('meridian installed'\\)\")",
+      "Bash(python -c \"import sklearn; print\\('sklearn:', sklearn.__version__\\)\")",
+      "Bash(python -c ' *)",
+      "PowerShell($f1 = \"C:\\\\Users\\\\frase\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\c--Users-frase-OneDrive-Documents-MMM-Model-Project\\\\1b2321a9-825a-4d0d-861e-794bce9d509c\\\\tasks\\\\brqfahvuo.output\"; $f2 = \"C:\\\\Users\\\\frase\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\c--Users-frase-OneDrive-Documents-MMM-Model-Project\\\\1b2321a9-825a-4d0d-861e-794bce9d509c\\\\tasks\\\\b9xo82vp0.output\"; Write-Host \"custom_pymc size:\" \\(Get-Item $f1\\).Length; Write-Host \"pymc_marketing size:\" \\(Get-Item $f2\\).Length)",
+      "PowerShell($csv = \"c:\\\\Users\\\\frase\\\\OneDrive\\\\Documents\\\\MMM Model Project\\\\results\\\\mmm_benchmark_results.csv\"; if \\(Test-Path $csv\\) { $data = Import-Csv $csv; Write-Host \"Total rows: $\\($data.Count\\)\"; $data | Group-Object scenario, model | Select-Object Name, Count | Format-Table -AutoSize })",
+      "PowerShell($csv = \"c:\\\\Users\\\\frase\\\\OneDrive\\\\Documents\\\\MMM Model Project\\\\results\\\\mmm_benchmark_results.csv\"; $data = Import-Csv $csv; Write-Host \"Total rows: $\\($data.Count\\)\"; $data | Group-Object scenario, model | Select-Object Name, Count | Format-Table -AutoSize)",
+      "PowerShell($log = \"c:\\\\Users\\\\frase\\\\OneDrive\\\\Documents\\\\MMM Model Project\\\\results\\\\benchmark_log.txt\"; $lines = Get-Content $log; Write-Host \"Total lines: $\\($lines.Count\\)\"; $lines | Select-Object -Last 5)",
+      "PowerShell($csv = \"c:\\\\Users\\\\frase\\\\OneDrive\\\\Documents\\\\MMM Model Project\\\\results\\\\mmm_benchmark_results.csv\"; $data = Import-Csv $csv; Write-Host \"Total rows: $\\($data.Count\\)\"; $data | Group-Object scenario, model | Select-Object Name, Count | Format-Table -AutoSize; Write-Host \"\"; $data | Where-Object { $_.model -eq \"meridian\" } | Select-Object scenario, mape_holdout, runtime_seconds | Format-Table -AutoSize)",
+      "PowerShell($data = Import-Csv \"c:\\\\Users\\\\frase\\\\OneDrive\\\\Documents\\\\MMM Model Project\\\\results\\\\mmm_benchmark_results.csv\"; Write-Host \"Total rows: $\\($data.Count\\)\"; $data | Group-Object scenario, model | Select-Object Name, Count | Format-Table -AutoSize)",
+      "PowerShell($log = Get-Content \"c:\\\\Users\\\\frase\\\\OneDrive\\\\Documents\\\\MMM Model Project\\\\results\\\\pymc_marketing_log.txt\"; $timings = $log | Select-String \"took \\\\d+ seconds\" | ForEach-Object { $_ -match \"took \\(\\\\d+\\) seconds\" | Out-Null; [int]$matches[1] }; $scenarios = $log | Select-String \"Running pymc_marketing for scenario:\" | ForEach-Object { \\($_ -split \": \"\\)[1].Trim\\(\\) }; for \\($i=0; $i -lt $timings.Count; $i++\\) { Write-Host \"$\\($scenarios[$i]\\): $\\($timings[$i]\\)s \\($\\([math]::Round\\($timings[$i]/60,1\\)\\) min\\)\" }; Write-Host \"\"; Write-Host \"Current time: $\\(Get-Date -Format 'HH:mm:ss'\\)\")",
+      "PowerShell($log = Get-Content \"c:\\\\Users\\\\frase\\\\OneDrive\\\\Documents\\\\MMM Model Project\\\\results\\\\pymc_marketing_log.txt\"; $log | Select-String \"Running pymc|took \\\\d+|saved\" | Select-Object -Last 10; Write-Host \"\"; Write-Host \"Log last modified: $\\(\\(Get-Item 'c:\\\\Users\\\\frase\\\\OneDrive\\\\Documents\\\\MMM Model Project\\\\results\\\\pymc_marketing_log.txt'\\).LastWriteTime.ToString\\('HH:mm:ss'\\)\\)\")",
+      "PowerShell($log = Get-Content \"c:\\\\Users\\\\frase\\\\OneDrive\\\\Documents\\\\MMM Model Project\\\\results\\\\pymc_marketing_log.txt\"; $log | Select-String \"Running pymc|saved \\\\d+ total|took \\\\d+ seconds\" | ForEach-Object { $_.Line.Trim\\(\\) })",
+      "Bash(python -c \"from src.config import SCENARIO_CONFIGS; [\\(print\\(k, 'n_weeks:', v.n_weeks\\)\\) for k,v in SCENARIO_CONFIGS.items\\(\\)]\")",
+      "Bash(python -c \"from src.config import SCENARIO_CONFIGS; print\\(list\\(SCENARIO_CONFIGS.keys\\(\\)\\)\\)\")",
+      "PowerShell(Get-Content \"c:\\\\Users\\\\frase\\\\OneDrive\\\\Documents\\\\MMM Model Project\\\\results\\\\pymc_marketing_log.txt\" | Where-Object { $_ -notmatch \"tensorflow|WARNING|warning|UserWarning|VisibleDeprecation|I0000|W0000|E tensor|oneDNN|AVX|Eigen\" } | Select-Object -Last 50)",
+      "PowerShell($data = Import-Csv \"c:\\\\Users\\\\frase\\\\OneDrive\\\\Documents\\\\MMM Model Project\\\\results\\\\mmm_benchmark_results.csv\"; Write-Host \"Rows: $\\($data.Count\\)\"; $data | Group-Object scenario, model | Select-Object Name | Format-Table -AutoSize; Write-Host \"Log last write: $\\(\\(Get-Item 'c:\\\\Users\\\\frase\\\\OneDrive\\\\Documents\\\\MMM Model Project\\\\results\\\\pymc_marketing_log.txt'\\).LastWriteTime.ToString\\('HH:mm:ss'\\)\\)\"; Write-Host \"Current time:   $\\(Get-Date -Format 'HH:mm:ss'\\)\")"
+    ]
+  }
+}

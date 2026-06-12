@@ -1,0 +1,206 @@
+WARNING (pytensor.configdefaults): g++ not available, if using conda: `conda install gxx`
+WARNING (pytensor.configdefaults): g++ not detected!  PyTensor will be unable to compile C-implementations and will default to Python. Performance may be severely degraded. To remove this warning, set PyTensor flags cxx to an empty string.
+2026-06-12 12:37:44.063448: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-06-12 12:37:45.309976: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+WARNING:tensorflow:From C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\tensorflow_probability\python\internal\backend\numpy\_utils.py:48: The name tf.logging.TaskLevelStatusMessage is deprecated. Please use tf.compat.v1.logging.TaskLevelStatusMessage instead.
+
+WARNING:tensorflow:From C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\tensorflow_probability\python\internal\backend\numpy\_utils.py:48: The name tf.control_flow_v2_enabled is deprecated. Please use tf.compat.v1.control_flow_v2_enabled instead.
+
+C:\Users\frase\OneDrive\Documents\MMM Model Project\src\models\custom_pymc.py:223: RuntimeWarning: overflow encountered in exp
+  gam_samples = np.log1p(np.exp(raw_samples[:, C: 2 * C]))
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\numpy\lib\function_base.py:4655: RuntimeWarning: invalid value encountered in subtract
+  diff_b_a = subtract(b, a)
+Only 30 samples per chain. Reliable r-hat and ESS diagnostics require longer chains for accurate estimate.
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (1 chains in 1 job)
+NUTS: [intercept, adstock_alpha, saturation_slope, saturation_kappa, saturation_beta, y_sigma]
+Sampling 1 chain for 30 tune and 30 draw iterations (30 + 30 draws total) took 2604 seconds.
+The number of samples is too small to check convergence reliably.
+Running scenario: ideal
+  Fitting model: ols_ridge
+    -> saved 5 rows so far
+  Fitting model: robyn
+    -> saved 10 rows so far
+  Fitting model: custom_pymc
+    -> saved 15 rows so far
+  Fitting model: pymc_marketing
+Computing ... ---------------------------------------- 100% 0:00:00
+Sampling: [y]
+Sampling ... ---------------------------------------- 100% 0:00:00 / 0:00:00
+C:\Users\frase\OneDrive\Documents\MMM Model Project\main.py:73: UserWarning: Model pymc_marketing failed: all the input arrays must have same number of dimensions, but the array at index 0 has 1 dimension(s) and the array at index 1 has 0 dimension(s)
+  warnings.warn(f"Model {model_key} failed: {exc}")
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\meridian\data\input_data.py:369: UserWarning: Revenue from the `kpi` data is used when `kpi_type`=`revenue`. `revenue_per_kpi` is ignored.
+  warnings.warn(
+2026-06-12 13:21:34.671648: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\meridian\model\model.py:67: UserWarning: In a nationally aggregated model, the `media_effects_dist` will be reset to `normal`.
+  warnings.warn(
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1781284895.015200   22460 service.cc:145] XLA service 0x205d6c91260 initialized for platform Host (this does not guarantee that XLA will be used). Devices:
+I0000 00:00:1781284895.016107   22460 service.cc:153]   StreamExecutor device (0): Host, Default Version
+I0000 00:00:1781284895.228649   22460 device_compiler.h:188] Compiled cluster using XLA!  This line is logged at most once for the lifetime of the process.
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\meridian\model\prior_distribution.py:846: UserWarning: Hierarchical distribution parameters must be deterministically zero for national models. tau_g_excl_baseline has been automatically set to Deterministic(0).
+  warnings.warn(
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\meridian\model\prior_distribution.py:846: UserWarning: Hierarchical distribution parameters must be deterministically zero for national models. eta_m has been automatically set to Deterministic(0).
+  warnings.warn(
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\meridian\model\prior_distribution.py:846: UserWarning: Hierarchical distribution parameters must be deterministically zero for national models. eta_rf has been automatically set to Deterministic(0).
+  warnings.warn(
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\meridian\model\prior_distribution.py:846: UserWarning: Hierarchical distribution parameters must be deterministically zero for national models. eta_om has been automatically set to Deterministic(0).
+  warnings.warn(
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\meridian\model\prior_distribution.py:846: UserWarning: Hierarchical distribution parameters must be deterministically zero for national models. eta_orf has been automatically set to Deterministic(0).
+  warnings.warn(
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\meridian\model\prior_distribution.py:846: UserWarning: Hierarchical distribution parameters must be deterministically zero for national models. xi_c has been automatically set to Deterministic(0).
+  warnings.warn(
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\meridian\model\prior_distribution.py:846: UserWarning: Hierarchical distribution parameters must be deterministically zero for national models. xi_n has been automatically set to Deterministic(0).
+  warnings.warn(
+2026-06-12 13:22:53.707708: I tensorflow/compiler/mlir/tensorflow/utils/dump_mlir_util.cc:268] disabling MLIR crash reproducer, set env var `MLIR_CRASH_REPRODUCER_DIRECTORY` to enable.
+W0000 00:00:1781284976.073861   22460 assert_op.cc:38] Ignoring Assert operator mcmc_retry_init/assert_equal_1/Assert/AssertGuard/Assert
+2026-06-12 13:24:30.145379: E tensorflow/core/util/util.cc:131] oneDNN supports DT_BOOL only on platforms with AVX-512. Falling back to the default Eigen-based implementation if present.
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\scipy\optimize\_numdiff.py:590: RuntimeWarning: invalid value encountered in subtract
+  df = fun(x) - f0
+C:\Users\frase\OneDrive\Documents\MMM Model Project\src\models\custom_pymc.py:223: RuntimeWarning: overflow encountered in exp
+  gam_samples = np.log1p(np.exp(raw_samples[:, C: 2 * C]))
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\numpy\lib\function_base.py:4655: RuntimeWarning: invalid value encountered in subtract
+  diff_b_a = subtract(b, a)
+Only 30 samples per chain. Reliable r-hat and ESS diagnostics require longer chains for accurate estimate.
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (1 chains in 1 job)
+NUTS: [intercept, adstock_alpha, saturation_slope, saturation_kappa, saturation_beta, y_sigma]
+Sampling 1 chain for 30 tune and 30 draw iterations (30 + 30 draws total) took 2809 seconds.
+The number of samples is too small to check convergence reliably.
+  Fitting model: meridian
+    -> saved 20 rows so far
+Running scenario: multicollinearity
+  Fitting model: ols_ridge
+    -> saved 25 rows so far
+  Fitting model: robyn
+    -> saved 30 rows so far
+  Fitting model: custom_pymc
+    -> saved 35 rows so far
+  Fitting model: pymc_marketing
+Computing ... ---------------------------------------- 100% 0:00:00
+Sampling: [y]
+Sampling ... ---------------------------------------- 100% 0:00:00 / 0:00:00
+C:\Users\frase\OneDrive\Documents\MMM Model Project\main.py:73: UserWarning: Model pymc_marketing failed: all the input arrays must have same number of dimensions, but the array at index 0 has 1 dimension(s) and the array at index 1 has 0 dimension(s)
+  warnings.warn(f"Model {model_key} failed: {exc}")
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\meridian\data\input_data.py:369: UserWarning: Revenue from the `kpi` data is used when `kpi_type`=`revenue`. `revenue_per_kpi` is ignored.
+  warnings.warn(
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\meridian\model\model.py:67: UserWarning: In a nationally aggregated model, the `media_effects_dist` will be reset to `normal`.
+  warnings.warn(
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\meridian\model\prior_distribution.py:846: UserWarning: Hierarchical distribution parameters must be deterministically zero for national models. tau_g_excl_baseline has been automatically set to Deterministic(0).
+  warnings.warn(
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\meridian\model\prior_distribution.py:846: UserWarning: Hierarchical distribution parameters must be deterministically zero for national models. eta_m has been automatically set to Deterministic(0).
+  warnings.warn(
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\meridian\model\prior_distribution.py:846: UserWarning: Hierarchical distribution parameters must be deterministically zero for national models. eta_rf has been automatically set to Deterministic(0).
+  warnings.warn(
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\meridian\model\prior_distribution.py:846: UserWarning: Hierarchical distribution parameters must be deterministically zero for national models. eta_om has been automatically set to Deterministic(0).
+  warnings.warn(
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\meridian\model\prior_distribution.py:846: UserWarning: Hierarchical distribution parameters must be deterministically zero for national models. eta_orf has been automatically set to Deterministic(0).
+  warnings.warn(
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\meridian\model\prior_distribution.py:846: UserWarning: Hierarchical distribution parameters must be deterministically zero for national models. xi_c has been automatically set to Deterministic(0).
+  warnings.warn(
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\meridian\model\prior_distribution.py:846: UserWarning: Hierarchical distribution parameters must be deterministically zero for national models. xi_n has been automatically set to Deterministic(0).
+  warnings.warn(
+W0000 00:00:1781287998.571784   22460 assert_op.cc:38] Ignoring Assert operator mcmc_retry_init/assert_equal_1/Assert/AssertGuard/Assert
+Only 30 samples per chain. Reliable r-hat and ESS diagnostics require longer chains for accurate estimate.
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (1 chains in 1 job)
+NUTS: [intercept, adstock_alpha, saturation_slope, saturation_kappa, saturation_beta, y_sigma]
+Sampling 1 chain for 30 tune and 30 draw iterations (30 + 30 draws total) took 758 seconds.
+The number of samples is too small to check convergence reliably.
+  Fitting model: meridian
+    -> saved 40 rows so far
+Running scenario: data_scarcity
+  Fitting model: ols_ridge
+    -> saved 45 rows so far
+  Fitting model: robyn
+    -> saved 50 rows so far
+  Fitting model: custom_pymc
+    -> saved 55 rows so far
+  Fitting model: pymc_marketing
+Computing ... ---------------------------------------- 100% 0:00:00
+Sampling: [y]
+Sampling ... ---------------------------------------- 100% 0:00:00 / 0:00:00
+C:\Users\frase\OneDrive\Documents\MMM Model Project\main.py:73: UserWarning: Model pymc_marketing failed: all the input arrays must have same number of dimensions, but the array at index 0 has 1 dimension(s) and the array at index 1 has 0 dimension(s)
+  warnings.warn(f"Model {model_key} failed: {exc}")
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\meridian\data\input_data.py:369: UserWarning: Revenue from the `kpi` data is used when `kpi_type`=`revenue`. `revenue_per_kpi` is ignored.
+  warnings.warn(
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\meridian\model\model.py:67: UserWarning: In a nationally aggregated model, the `media_effects_dist` will be reset to `normal`.
+  warnings.warn(
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\meridian\model\prior_distribution.py:846: UserWarning: Hierarchical distribution parameters must be deterministically zero for national models. tau_g_excl_baseline has been automatically set to Deterministic(0).
+  warnings.warn(
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\meridian\model\prior_distribution.py:846: UserWarning: Hierarchical distribution parameters must be deterministically zero for national models. eta_m has been automatically set to Deterministic(0).
+  warnings.warn(
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\meridian\model\prior_distribution.py:846: UserWarning: Hierarchical distribution parameters must be deterministically zero for national models. eta_rf has been automatically set to Deterministic(0).
+  warnings.warn(
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\meridian\model\prior_distribution.py:846: UserWarning: Hierarchical distribution parameters must be deterministically zero for national models. eta_om has been automatically set to Deterministic(0).
+  warnings.warn(
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\meridian\model\prior_distribution.py:846: UserWarning: Hierarchical distribution parameters must be deterministically zero for national models. eta_orf has been automatically set to Deterministic(0).
+  warnings.warn(
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\meridian\model\prior_distribution.py:846: UserWarning: Hierarchical distribution parameters must be deterministically zero for national models. xi_c has been automatically set to Deterministic(0).
+  warnings.warn(
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\meridian\model\prior_distribution.py:846: UserWarning: Hierarchical distribution parameters must be deterministically zero for national models. xi_n has been automatically set to Deterministic(0).
+  warnings.warn(
+W0000 00:00:1781288973.001342   22460 assert_op.cc:38] Ignoring Assert operator mcmc_retry_init/assert_equal_1/Assert/AssertGuard/Assert
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\scipy\optimize\_numdiff.py:590: RuntimeWarning: invalid value encountered in subtract
+  df = fun(x) - f0
+Only 30 samples per chain. Reliable r-hat and ESS diagnostics require longer chains for accurate estimate.
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (1 chains in 1 job)
+NUTS: [intercept, adstock_alpha, saturation_slope, saturation_kappa, saturation_beta, y_sigma]
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\pytensor\tensor\elemwise.py:710: RuntimeWarning: overflow encountered in power
+  variables = ufunc(*ufunc_args, **ufunc_kwargs)
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\pytensor\scalar\basic.py:2094: RuntimeWarning: invalid value encountered in divide
+  return x / y
+C:\Users\frase\OneDrive\Documents\MMM Model Project\main.py:73: UserWarning: Model pymc_marketing failed: (34, 'Result too large')
+Apply node that caused the error: Composite{...}(Composite{...}.4, Squeeze{axis=0}.0, Composite{...}.0, Sum{axis=0}.0, Sum{axis=0}.0, Composite{...}.3, SpecifyShape.0, Squeeze{axis=0}.0, Composite{...}.6, Composite{...}.2, Sum{axis=0}.0)
+Toposort index: 82
+Inputs types: [TensorType(float64, shape=(5,)), TensorType(float64, shape=(5,)), TensorType(float64, shape=(5,)), TensorType(float64, shape=(5,)), TensorType(float64, shape=(5,)), TensorType(float64, shape=(5,)), TensorType(float64, shape=(5,)), TensorType(float64, shape=(5,)), TensorType(bool, shape=(5,)), TensorType(float64, shape=(5,)), TensorType(float64, shape=(5,))]
+Inputs shapes: [(5,), (5,), (5,), (5,), (5,), (5,), (5,), (5,), (5,), (5,), (5,)]
+Inputs strides: [(8,), (8,), (8,), (8,), (8,), (8,), (8,), (8,), (1,), (8,), (8,)]
+Inputs values: [array([  3.40673262,  49.32714297,  50.42267527, 211.21093424,
+       120.83728677]), array([  0.44761354,  42.40629906, 239.70021302,   6.2133873 ,
+        19.16270758]), array([  1.44761354,  43.40629906, 240.70021302,   7.2133873 ,
+        20.16270758]), array([nan, nan, nan, nan, nan]), array([nan, nan, nan, nan, nan]), array([ -1.51410339, -21.92317465, -22.4100779 , -93.87152633,
+       -53.70546079]), array([1.22575366, 3.8984745 , 3.92044098, 5.35285732, 4.7944449 ]), array([5.89684579e+00, 3.09453634e+73,            inf, 5.87597232e+16,
+       9.61189871e+41]), array([False, False, False, False, False]), array([  -0.6433838 ,  -19.29168847, -106.97787246,   -3.20594991,
+         -8.96120337]), array([nan, nan, nan, nan, nan])]
+Outputs clients: [[Join(0, Composite{((-0.25 * i2) + ((i0 / i1) / i1))}.0, Composite{(((i0 + i1) * i2 * i3) + i4)}.0, Composite{...}.1, Composite{...}.0, Composite{(1.0 + ((i0 + i1) * i2))}.0, Composite{(1.0 + switch(i3, (-0.25 * i1 * i1), 0.0) + ((i2 / sqr(i1)) * i1) + cast{float64}((-i0)))}.0)], [Join(0, Composite{((-0.25 * i2) + ((i0 / i1) / i1))}.0, Composite{(((i0 + i1) * i2 * i3) + i4)}.0, Composite{...}.1, Composite{...}.0, Composite{(1.0 + ((i0 + i1) * i2))}.0, Composite{(1.0 + switch(i3, (-0.25 * i1 * i1), 0.0) + ((i2 / sqr(i1)) * i1) + cast{float64}((-i0)))}.0)]]
+
+HINT: Re-running with most PyTensor optimizations disabled could provide a back-trace showing when this node was created. This can be done by setting the PyTensor flag 'optimizer=fast_compile'. If that does not work, PyTensor optimizations can be disabled with 'optimizer=None'.
+HINT: Use the PyTensor flag `exception_verbosity=high` for a debug print-out and storage map footprint of this Apply node.
+  warnings.warn(f"Model {model_key} failed: {exc}")
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\meridian\data\input_data.py:369: UserWarning: Revenue from the `kpi` data is used when `kpi_type`=`revenue`. `revenue_per_kpi` is ignored.
+  warnings.warn(
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\meridian\model\model.py:67: UserWarning: In a nationally aggregated model, the `media_effects_dist` will be reset to `normal`.
+  warnings.warn(
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\meridian\model\prior_distribution.py:846: UserWarning: Hierarchical distribution parameters must be deterministically zero for national models. tau_g_excl_baseline has been automatically set to Deterministic(0).
+  warnings.warn(
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\meridian\model\prior_distribution.py:846: UserWarning: Hierarchical distribution parameters must be deterministically zero for national models. eta_m has been automatically set to Deterministic(0).
+  warnings.warn(
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\meridian\model\prior_distribution.py:846: UserWarning: Hierarchical distribution parameters must be deterministically zero for national models. eta_rf has been automatically set to Deterministic(0).
+  warnings.warn(
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\meridian\model\prior_distribution.py:846: UserWarning: Hierarchical distribution parameters must be deterministically zero for national models. eta_om has been automatically set to Deterministic(0).
+  warnings.warn(
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\meridian\model\prior_distribution.py:846: UserWarning: Hierarchical distribution parameters must be deterministically zero for national models. eta_orf has been automatically set to Deterministic(0).
+  warnings.warn(
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\meridian\model\prior_distribution.py:846: UserWarning: Hierarchical distribution parameters must be deterministically zero for national models. xi_c has been automatically set to Deterministic(0).
+  warnings.warn(
+C:\Users\frase\AppData\Local\Programs\Python\Python310\lib\site-packages\meridian\model\prior_distribution.py:846: UserWarning: Hierarchical distribution parameters must be deterministically zero for national models. xi_n has been automatically set to Deterministic(0).
+  warnings.warn(
+W0000 00:00:1781289178.113424   22460 assert_op.cc:38] Ignoring Assert operator mcmc_retry_init/assert_equal_1/Assert/AssertGuard/Assert
+  Fitting model: meridian
+    -> saved 60 rows so far
+Running scenario: complex_adstock
+  Fitting model: ols_ridge
+    -> saved 65 rows so far
+  Fitting model: robyn
+    -> saved 70 rows so far
+  Fitting model: custom_pymc
+    -> saved 75 rows so far
+  Fitting model: pymc_marketing
+  Fitting model: meridian
+    -> saved 80 rows so far
+Benchmark complete. Results saved to results\mmm_benchmark_results.csv
